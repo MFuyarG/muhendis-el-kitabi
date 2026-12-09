@@ -10,7 +10,7 @@ ISO 286 tablolarında satır satır sapma aramadan, geçme türünü saniyeler i
 ---
 
 ## 🚀 Hemen dene (kurulum yok)
-Tarayıcıda aç: **https://MFuyarG.github.io/muhendis-el-kitabi/**
+Tarayıcıda aç: **https://mfuyarg.github.io/muhendis-el-kitabi/**
 
 ## ⬇️ Windows uygulamasını indir
 [**Releases**](../../releases/latest) sayfasından `Muhendis-Interaktif-El-Kitabi-v1.exe` dosyasını indirip çift tıklayın. Kurulum gerekmez.
