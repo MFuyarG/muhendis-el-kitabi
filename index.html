@@ -190,9 +190,56 @@ select.field{padding-right:4px}
 /* Sunum modu */
 body.present .sb,body.present .slogan,body.present .foot{display:none}
 @media (max-width:1100px){ .sb{width:230px} }
+/* ---------- Telefon / dar ekran ---------- */
 @media (max-width:820px){
-  body{overflow:auto} .app{flex-direction:column;height:auto} .sb{width:auto} .stage{min-height:100vh}
-  .module{position:static;display:none} .module.on{display:flex}
+  html,body{height:auto}
+  body{overflow-x:hidden;overflow-y:auto;font-size:14.5px}
+  #bgimg{background-position:center top;background-size:cover;opacity:.22}
+  #bgfade{background:linear-gradient(180deg,rgba(11,15,23,.55),rgba(11,15,23,.85))}
+  .app{flex-direction:column;height:auto;min-height:100vh}
+  /* kenar çubuğu parçalara ayrılır: üstte kimlik + modüller, altta sayaç + söz */
+  .sb{display:contents}
+  .sb>*{margin-left:12px;margin-right:12px}
+  .sb .logo{order:1;margin-top:12px}
+  .sb .logo img{width:48px;height:48px}
+  .author{order:2;border-bottom:none;margin-bottom:0}
+  .navh{order:3} .sb>.nav{order:3;width:auto;background:rgba(7,10,16,.6);padding:6px 10px}
+  .sb>.nav>span:not(.vtag){display:none}
+  .main{order:4;min-width:0}
+  .sb>.cnth,.counter,.cnote{order:5}
+  .sp{display:none}
+  .quote{order:6;margin-top:10px} .copy{order:7;margin-bottom:14px}
+  .slogan{flex-wrap:wrap;text-align:center;margin-top:8px}
+  .stage{flex:none}
+  .module{position:static;display:none;padding:10px 10px 8px} .module.on{display:flex}
+  .foot{flex-direction:column;gap:4px} .foot span{white-space:normal!important}
+  .hbar{flex-wrap:wrap;padding:10px 12px}
+  .hbar .t{flex:1 1 100%}
+  .hbar h1{font-size:18px}
+  .hbar .btn{flex:1 1 auto}
+  .modal{padding:6px;justify-content:flex-start} .mbox{width:100%;min-width:0;padding:10px}
+  .mtool input{width:100%!important} .mtool .info{min-width:0;flex:1 1 100%} .mtool .btn{flex:1 1 auto}
+  #shView{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  /* ISO 286 modülü */
+  #m-iso286 .content{flex-direction:column}
+  #m-iso286 .inputs{width:auto;overflow:visible}
+  #m-iso286 .right{min-height:auto}
+  #m-iso286 .verdict{flex-direction:column;gap:6px;padding:10px 14px}
+  #m-iso286 .verdict .r{text-align:left}
+  #m-iso286 .verdict .ft{font-size:22px}
+  #m-iso286 .verdict .code{font-size:24px}
+  #m-iso286 .tabs{min-height:0}
+  #m-iso286 .tabbar{overflow-x:auto;padding:4px 4px 0;-webkit-overflow-scrolling:touch}
+  #m-iso286 .tabbar button{white-space:nowrap;padding:8px 10px;flex:none}
+  #m-iso286 .pane{min-height:0}
+  #m-iso286 #diag{flex:none;height:320px;min-height:0;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+  #m-iso286 #diag svg{width:600px!important;height:320px!important;max-width:none}
+  #m-iso286 .tblwrap,#m-iso286 .trace{flex:none;max-height:65vh}
+  #m-iso286 .toprow{flex-wrap:wrap;gap:8px}
+  #m-iso286 .results{flex-direction:column}
+  #m-iso286 .mobhint{display:block!important;text-align:center}
+  #m-iso286 .chips button{padding:7px 2px}
+  #m-iso286 table.pt{min-width:640px}
 }
 /* ---------- Modül stilleri ---------- */
 #m-iso286 .content{flex:1;display:flex;gap:12px;min-height:0}
@@ -249,6 +296,7 @@ body.present .sb,body.present .slogan,body.present .foot{display:none}
 #m-iso286 .rgrid .a{color:#93a1b0;font-size:12px}
 #m-iso286 .rgrid .b{color:#93a1b0;font-style:italic;font-family:"Cambria Math",Georgia,serif;font-size:13px}
 #m-iso286 .rgrid .c{font:600 15px Consolas,"Cascadia Mono",Menlo,"DejaVu Sans Mono",monospace;text-align:right;white-space:nowrap}
+#m-iso286 .mobhint{display:none}
 </style>
 </head>
 <body>
@@ -267,7 +315,7 @@ body.present .sb,body.present .slogan,body.present .foot{display:none}
     <button class="nav on" data-m="iso286"><span class="vtag">v1</span><b>Limitler ve Alıştırmalar</b><span>ISO 286-1 / ISO 286-2</span></button>
     <button class="nav" disabled title="v2 sürümünde yayımlanacak"><span class="vtag">v2</span><b>Cıvatalı Bağlantı Tasarım Asistanı</b><span>v2 sürümünde · yakında</span></button>
     <button class="nav" disabled title="v3 sürümünde yayımlanacak"><span class="vtag">v3</span><b>Dört Çubuk Mekanizması</b><span>v3 sürümünde · yakında</span></button>
-    <div class="navh">ZİYARETÇİ SAYACI</div>
+    <div class="navh cnth">ZİYARETÇİ SAYACI</div>
     <div class="counter"><div><small>Kullanıcı</small><b id="cntUsers">…</b></div><div><small>Toplam açılış</small><b id="cntOpens">…</b></div></div>
     <div class="cnote" id="cntNote">Sayaç bağlanıyor…</div>
     <div class="sp"></div>
@@ -330,7 +378,7 @@ body.present .sb,body.present .slogan,body.present .foot{display:none}
           <button data-t="2">Alıştırma Rehberi</button>
           <button data-t="3">Hesap İzi</button>
         </div>
-        <div class="pane on" id="t0"><div id="diag" title="Fareyi gezdirerek herhangi bir seviyenin sapmasını ve gerçek ölçüsünü okuyun"></div><div id="bar"></div></div>
+        <div class="pane on" id="t0"><div class="hint mobhint">↔ Diyagramı yana kaydırarak tamamını görebilirsiniz</div><div id="diag" title="Fareyi gezdirerek herhangi bir seviyenin sapmasını ve gerçek ölçüsünü okuyun"></div><div id="bar"></div></div>
         <div class="pane" id="t1">
           <div class="toprow"><label><input type="radio" name="tk" id="rH" checked> Delik (büyük harf)</label>
             <label><input type="radio" name="tk" id="rS"> Mil (küçük harf)</label><span style="flex:1"></span><span class="hint" id="lbTbl"></span></div>
@@ -950,7 +998,8 @@ function drawDiagram() {
   const d = $("diag"), b = $("bar"), r = st.result;
   if (!d.offsetParent) return;
   if (!r) { d.innerHTML = `<div style="display:flex;height:100%;align-items:center;justify-content:center;color:#93a1b0">Geçerli bir giriş bekleniyor…</div>`; b.innerHTML = ""; return; }
-  const W = Math.max(d.clientWidth, 400), H = Math.max(d.clientHeight, 210);
+  const narrow = window.innerWidth <= 820;
+  const W = Math.max(d.clientWidth, narrow ? 600 : 400), H = Math.max(d.clientHeight, 210);
   d.innerHTML = diagramSVG(r, DARK, st.unit, W, H, st.hover, "dk");
   b.innerHTML = barSVG(r, DARK, st.unit, Math.max(b.clientWidth, 400), 78);
 }
