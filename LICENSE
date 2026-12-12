@@ -1,21 +1,47 @@
-MIT License
+İNTERAKTİF MÜHENDİS EL KİTABI — ÜCRETSİZ KULLANIM LİSANSI
+Sürüm 2.1.0 ve sonrası için geçerlidir.
 
-Copyright (c) 2026 Mücahit Furkan UYAR
+Telif hakkı © 2026 Mücahit Furkan UYAR. Tüm hakları saklıdır.
+İletişim: https://www.linkedin.com/in/mfuyar/
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. ÜCRETSİZ KULLANIM
+   Bu yazılımı (tarayıcı sürümü ve Windows uygulaması) kişisel, eğitim ve
+   ticari işlerinizde ücretsiz kullanabilirsiniz. Ürettiğiniz hesap föyleri
+   ve sonuçlar size aittir.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. PAYLAŞIM
+   Yazılımın resmî bağlantısını ve resmî indirme sayfasını serbestçe
+   paylaşabilirsiniz:
+     https://mfuyarg.github.io/muhendis-el-kitabi/
+     https://github.com/MFuyarG/muhendis-el-kitabi/releases
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. YAZILI İZİN GEREKTİRENLER
+   Aşağıdakiler için yazarın önceden yazılı izni gerekir:
+   a) Yazılımın veya herhangi bir bölümünün kopyalanarak başka bir yerde
+      (web sitesi, uygulama mağazası, dosya paylaşım sitesi vb.)
+      yayımlanması veya dağıtılması,
+   b) Değiştirilmesi, çevrilmesi, başka bir yazılıma eklenmesi,
+   c) Satılması, kiralanması veya ücretli bir ürünün parçası yapılması,
+   d) Kaynak kodunun tersine mühendislikle çözümlenmesi, kod veya veri
+      tablolarının çıkarılıp başka bir üründe kullanılması,
+   e) Yazar adı, telif bildirimi veya bağlantıların kaldırılması.
+
+4. SORUMLULUK REDDİ
+   Yazılım "olduğu gibi" sunulur. Hesaplar ön boyutlandırma ve bilgilendirme
+   amaçlıdır; nihai tasarım ve güvenlik açısından kritik kararlarda ilgili
+   standart, analiz ve mühendislik doğrulaması esas alınmalıdır. Yazar,
+   kullanımdan doğabilecek doğrudan veya dolaylı zararlardan sorumlu değildir.
+
+5. ÖNCEKİ SÜRÜMLER
+   Daha önce MIT lisansıyla yayımlanmış sürümler (v1.0.0, v2.0.0), o lisansla
+   elde edilmiş kopyalar için MIT lisansına tabi kalır. Bu lisans 2.1.0 ve
+   sonraki sürümleri kapsar.
+
+---------------------------------------------------------------------------
+INTERACTIVE ENGINEERING HANDBOOK — FREEWARE LICENSE (summary in English)
+Copyright © 2026 Mücahit Furkan UYAR. All rights reserved.
+Free to use for personal, educational and commercial work. Sharing the official
+links is allowed. Redistribution, modification, resale, reverse engineering or
+removing the author notice requires prior written permission. Provided "as is",
+without warranty of any kind. Versions previously released under the MIT
+License (v1.0.0, v2.0.0) remain under MIT for copies obtained under it.
